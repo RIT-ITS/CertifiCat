@@ -57,7 +57,6 @@ certificat:
       account_kid: "atTXZtcIpapuQnvikq...jkH1EagEJJoi7Ae"
       account_hmac_key: "Uaf92GO53kY8DJRw...eoYvyJLUUDoLiF"
       account_email: "contact@acme.edu"
-
     # This binding should use a UCC profile
     multi_domain_binding:
       directory: "https://acme-us.certinext.io/v1/directory"

@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project uses modified [Calendar Versioning](https://calver.org/). 
 
-## Unreleased / In Development
+## [2026.12.1]
 
 - Fixed an order of operations bug with handling the directory URL after acme URLs
 - Added an integration test suite that tests a fresh CertifiCat install can issue a certificate
@@ -39,7 +39,7 @@ and this project uses modified [Calendar Versioning](https://calver.org/).
 - Added lego client instructions (thanks @jxscad-rit)
 - Added the acme.mask_account_update flag to allow CertifiCat to generate valid responses to account updates
 
-## [2026.8.3] - 2026-08-03
+## [2026.8.3]
 
 ### Added
 
@@ -48,7 +48,7 @@ and this project uses modified [Calendar Versioning](https://calver.org/).
 - `start` command for docker build that spawns the web ui and task runner
 - certinext-acme finalizer
 
-## [2026.8.2] - 2026-08-01
+## [2026.8.2]
 
 ### Fixed
 
@@ -56,13 +56,13 @@ and this project uses modified [Calendar Versioning](https://calver.org/).
 
 - Changing ACME finalizer to verify all nameservers for presence of DNS-01 token before submitting order to upstream
 
-## [2026.8.2] - 2026-08-01
+## [2026.8.1]
 
 ### Fixed
 
 - Fixed ssl database option lookup for Huey stats connection
 
-## [2026.8.1] - 2026-08-01
+## [2026.8.1]
 
 ### Added
 

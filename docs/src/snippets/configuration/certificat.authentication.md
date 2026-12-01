@@ -224,18 +224,10 @@ The debug setting for the Django SAML plugin. This increases log verbosity.
 ---
 
 #### `certificat.authentication.group_attribute` {data-toc-label='group_attribute' : #certificat.authentication[saml].group_attribute}
-<span class="mdx-badge" title=""><span class="mdx-badge__icon">[:material-water:](../convention#default 'Default value')</span><span class="mdx-badge__text">"memberof"</span></span>
+<span class="mdx-badge" title=""><span class="mdx-badge__icon">[:material-water:](../convention#default 'Default value')</span><span class="mdx-badge__text">"memberOf"</span></span>
 <span class="mdx-badge" title=""><span class="mdx-badge__icon">[:material-shape:](../convention#type 'Type')</span><span class="mdx-badge__text">string</span></span>
 
 The name (or translated name) of the group attribute in the returned SAML assertion
-
----
-
-#### `certificat.authentication.group_sync_prefix` {data-toc-label='group_sync_prefix' : #certificat.authentication[saml].group_sync_prefix}
-<span class="mdx-badge" title=""><span class="mdx-badge__icon">[:material-water:](../convention#default 'Default value')</span><span class="mdx-badge__text">"SAML/"</span></span>
-<span class="mdx-badge" title=""><span class="mdx-badge__icon">[:material-shape:](../convention#type 'Type')</span><span class="mdx-badge__text">string</span></span>
-
-New groups synced from SAML will be prefixed with this identifier. Generally leave this setting as the default.
 
 ---
 

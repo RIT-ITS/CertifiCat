@@ -197,7 +197,7 @@ Logging levels for CertifiCat components
 ---
 
 #### `certificat.notifications` {data-toc-label='notifications' : #certificat.notifications}
-<span class="mdx-badge" title=""><span class="mdx-badge__icon">[:material-shape:](/convention 'Type')</span><span class="mdx-badge__text">object</span></span>
+<span class="mdx-badge" title=""><span class="mdx-badge__icon">[:material-shape:](../convention#type 'Type')</span><span class="mdx-badge__text">object</span></span>
 ``` json title='default' 
 {
   "on_finalization_success": null,

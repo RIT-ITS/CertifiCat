@@ -838,6 +838,19 @@ class NotificationEventConfig(BaseModel):
     services: list[str] = Field(
         [], description="A list of Apprise URLs to send notifications."
     )
+    template: str | None = Field(
+        None,
+        description=textwrap.dedent("""
+            HTML message body in the Django template language. The context has `order` (the order model), `link_to_order` (absolute URL of the order's page) and `domains` (sorted list of identifier values). Output is HTML-escaped. Unset uses the event's default message.
+        """).strip(),
+        examples=[
+            "`Order <a href='{{ link_to_order }}'>{{ order.name }}</a> with domains {{ domains|join:\", \" }} finalized successfully`"
+        ],
+    )
+    title: str | None = Field(
+        None,
+        description="Message title in the Django template language, with the same context as `template` and no HTML escaping. Unset uses the event's default title.",
+    )
 
 
 class NotificationSettings(BaseModel):

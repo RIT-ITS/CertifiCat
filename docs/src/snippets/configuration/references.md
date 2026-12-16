@@ -738,6 +738,23 @@ A list of Apprise URLs to send notifications.
 
 ---
 
+#### `NotificationEventConfig.template` {data-toc-label='template' : #NotificationEventConfig.template}
+<span class="mdx-badge" title=""><span class="mdx-badge__icon">[:material-shape:](../convention#type 'Type')</span><span class="mdx-badge__text">string | null</span></span>
+
+HTML message body in the Django template language. The context has `order` (the order model), `link_to_order` (absolute URL of the order's page) and `domains` (sorted list of identifier values). Output is HTML-escaped. Unset uses the event's default message.
+!!! example
+
+    `Order <a href='{{ link_to_order }}'>{{ order.name }}</a> with domains {{ domains|join:", " }} finalized successfully`
+
+---
+
+#### `NotificationEventConfig.title` {data-toc-label='title' : #NotificationEventConfig.title}
+<span class="mdx-badge" title=""><span class="mdx-badge__icon">[:material-shape:](../convention#type 'Type')</span><span class="mdx-badge__text">string | null</span></span>
+
+Message title in the Django template language, with the same context as `template` and no HTML escaping. Unset uses the event's default title.
+
+---
+
 ### NotificationSettings {: #refs.NotificationSettings}
 #### `NotificationSettings.on_finalization_error` {data-toc-label='on_finalization_error' : #NotificationSettings.on_finalization_error}
 <span class="mdx-badge" title=""><span class="mdx-badge__icon">[:material-shape:](../convention#type 'Type')</span><span class="mdx-badge__text">[NotificationEventConfig](#refs.NotificationEventConfig) | null</span></span>

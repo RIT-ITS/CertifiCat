@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project uses modified [Calendar Versioning](https://calver.org/). 
 
+## [Unreleased]
+
+- Added `template` and `title` options to notification events, written in the Django template language with the `order` object, `link_to_order` and `domains` in the context. Messages are sent as HTML and the defaults now link to the order and list its domains.
+- Finalization notifications are sent with the Apprise `success`/`failure` types and ✅/❌ titles, so supporting services show them in green or red.
+- The `stdout://` notification logger now logs plain text and logs failures at `ERROR`.
+
 ## [2026.12.1]
 
 - Fixed an order of operations bug with handling the directory URL after acme URLs

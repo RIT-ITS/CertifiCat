@@ -72,7 +72,7 @@ version:
       if [ "$CI_COMMIT_BRANCH" = "$CI_DEFAULT_BRANCH" ]; then
         RELEASE_VERSION="${CAL_VERSION}+${BUILD_NUMBER}"
         # Python packages need a PEP 440 version
-        APP_VERSION="${CAL_VERSION}+build.${BUILD_NUMBER}"
+        APP_VERSION="${CAL_VERSION}+${BUILD_NUMBER}"
         PUSH_LATEST=true
       else
         # The ref slug is already lowercase alphanumerics and hyphens. Keep it short
